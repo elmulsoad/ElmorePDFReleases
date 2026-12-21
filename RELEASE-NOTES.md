@@ -1,11 +1,11 @@
-# Lumos 1.22.5 for Windows and Android
+# ELMORE PDF Reader 1.23.0
 
-This release improves editing in narrow columns, rotated pages and embedded PDF content. Editing a word now preserves its superscript in the tested layouts.
+Lumos is now ELMORE. The new diamond and sparkle icon, launch animation and name appear on Windows, Android and the [web](https://lumos-pdf-elmul.pages.dev/).
 
-- **Windows x64** — Download Lumos-Setup.exe. The installer is unsigned.
-- **Android 9+** — Download Lumos.apk, signed with the Lumos release key.
-- **Verification** — Compare your file’s SHA-256 with SHA256SUMS.txt.
+- **Windows x64** — Download ELMORE-Setup.exe. This installer is unsigned.
+- **Android 9+** — Download ELMORE.apk. It uses the existing signing key and package ID.
+- **Web and iPad** — Return to the library and reload the existing site. Keep your browser data.
 
-Back up important files before upgrading. Use Settings → Updates for future versions. Automatic checks are optional and installation requires confirmation.
+Back up important files. Close Lumos and install the update over your existing copy. Keep existing sync folders in place. Some account prompts and folders may still use the previous name.
 
-[Open Lumos Web](https://lumos-pdf-elmul.pages.dev/) on iPad or in a browser. Web updates are delivered separately. Google and Microsoft sign-in on the new web address are under review.
+The Lumos-named files are identical copies for older automatic update checks. Install only one file for your platform. Compare its SHA-256 hash with SHA256SUMS.txt.
