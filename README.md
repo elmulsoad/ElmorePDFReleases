@@ -43,6 +43,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Lumos.apk
 
 A matching checksum checks file integrity. It does not verify the publisher's identity.
 
+## Privacy and license
+
+Lumos is free to use for personal, educational and internal workplace purposes. The software is proprietary. Share links to the official downloads. Your documents and annotations remain yours.
+
+[Privacy Policy](PRIVACY.md) · [Proprietary Software License](LICENSE.md) · [About Lumos](https://lumos-pdf-elmul.pages.dev/about)
+
 ## Report a problem
 
 [Open an issue](https://github.com/elmulsoad/LumosReleases/issues) with the app version, device, and steps to reproduce the issue. Keep personal documents, credentials, and account details out of public reports.
