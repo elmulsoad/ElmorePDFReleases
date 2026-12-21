@@ -2,21 +2,21 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Open Lumos Web](https://elmulsoad.github.io/LumosPDFWeb/) · [Browse releases](https://github.com/elmulsoad/LumosReleases/releases)
+[Download for Windows](https://github.com/elmulsoad/LumosReleases/releases/latest/download/Lumos-Setup.exe) · [Download for Android](https://github.com/elmulsoad/LumosReleases/releases/latest/download/Lumos.apk) · [Open Lumos Web](https://lumos-pdf-elmul.pages.dev/)
 
-## Install Lumos
+## Get started
 
-The Windows and Android downloads are being prepared. The web app is available now.
+- **Windows x64** — Run Lumos-Setup.exe. The current installer is unsigned, so Windows may show an unknown publisher warning.
+- **Android 9 or later** — Open Lumos.apk. Android may ask for permission to install apps from the browser you used. The APK is signed with the Lumos release key.
+- **iPad and web** — Open [Lumos](https://lumos-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, use Safari’s Share → Add to Home Screen.
 
-Once a release is published, open it and expand **Assets**. Choose the file for your device.
+Lumos works offline without an account. Google and Microsoft sign-in on the new web address are under review. The old GitHub Pages site has moved. Local browser data stays with the original site.
 
-| Platform | File | Installation |
-| --- | --- | --- |
-| Windows | Lumos-Setup.exe | Verify the download, then run the installer. Check the release notes for code-signing status. |
-| Android 9 or later | Lumos.apk | Open the APK on your device. Android may require permission to install from the app that downloaded it. |
-| iPad or browser | [Web app](https://elmulsoad.github.io/LumosPDFWeb/) | Open online first. In Safari, use Share → Add to Home Screen. |
+## Updates
 
-The source archives that GitHub generates for this download repository are not installers. For an upgrade, install the new build over the existing one. Back up important documents and notes before updating.
+In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. When prompted, open the [latest release](https://github.com/elmulsoad/LumosReleases/releases/latest) and install the file for your device over the existing app. Back up important documents before upgrading.
+
+The web app updates separately through Cloudflare. When an update is ready, return to the library and reload.
 
 ## What you can do
 
@@ -34,7 +34,7 @@ For offline access, open the web app and the documents you need while online. Cl
 
 ## Verify a download
 
-Compare your SHA-256 result with the matching entry in SHA256SUMS.txt from the same release.
+Compare your SHA-256 result with the matching entry in [SHA256SUMS.txt](https://github.com/elmulsoad/LumosReleases/releases/latest/download/SHA256SUMS.txt) from the same release.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Lumos-Setup.exe
