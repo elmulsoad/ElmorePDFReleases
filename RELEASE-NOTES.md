@@ -1,8 +1,9 @@
-# ELMORE PDF Reader 1.23.2
+# ELMORE PDF Reader 1.23.3
 
-- The selection menu opens just above selected text near the bottom of the screen.
-- Right-click menus use less space. Touch and enlarged accessibility controls keep their existing size.
-- Highlights stay aligned with the text after zooming.
+- In Notepad, open Grids to delete the current page from a multipage note. Confirm the deletion, or use Undo to bring the page back.
+- Highlight, underline, or strike through text you typed in Notepad.
+- With Select active, drag from blank paper or an unselected ink stroke to select multiple objects. Drag the selection to move it, or cut, copy, and paste it.
+- Windows and web readers have shorter toolbars. On wide screens, labels sit beside their icons.
 
 [Open the web app](https://lumos-pdf-elmul.pages.dev/)
 
