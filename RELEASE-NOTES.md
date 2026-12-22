@@ -1,15 +1,13 @@
-# ELMORE PDF Reader 1.23.3
+# ELMORE PDF Reader 1.23.4
 
-- In Notepad, open Grids to delete the current page from a multipage note. Confirm the deletion, or use Undo to bring the page back.
-- Highlight, underline, or strike through text you typed in Notepad.
-- With Select active, drag from blank paper or an unselected ink stroke to select multiple objects. Drag the selection to move it, or cut, copy, and paste it.
-- Windows and web readers have shorter toolbars. On wide screens, labels sit beside their icons.
+- The Windows installer now adds ELMORE to **Open with** for PDF files. Install the update, then right-click a PDF in File Explorer and choose **Open with → ELMORE**. Your default reader stays the same.
+- The registration follows the installation scope and supports folder names containing spaces.
+- Android includes the same reader features as 1.23.3. This release keeps the native update versions aligned.
 
 [Open the web app](https://lumos-pdf-elmul.pages.dev/)
 
 - **Windows x64** — Download ELMORE-Setup.exe. This installer is unsigned.
 - **Android 9+** — Download ELMORE.apk. It uses the existing signing key and package ID.
-- **Web and iPad** — Return to the library and reload the existing site. Keep your browser data.
 
 Back up important files. Close ELMORE or Lumos and install the update over your existing copy. Keep existing sync folders in place. Some account prompts and folders may still use the previous name.
 
