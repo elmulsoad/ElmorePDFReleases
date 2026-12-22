@@ -1,8 +1,12 @@
-# ELMORE PDF Reader 1.23.4
+# ELMORE PDF Reader 1.23.5
 
-- The Windows installer now adds ELMORE to **Open with** for PDF files. Install the update, then right-click a PDF in File Explorer and choose **Open with → ELMORE**. Your default reader stays the same.
-- The registration follows the installation scope and supports folder names containing spaces.
-- Android includes the same reader features as 1.23.3. This release keeps the native update versions aligned.
+On Android, Back exits ELMORE only from the start page.
+
+- Back closes open menus and dialogs first.
+- From a PDF or note, Back returns to the library.
+- From a collection, Favorites, search results or the expanded All PDFs list, Back restores the start page.
+
+Windows retains the features of 1.23.4 and shares this release number for update compatibility.
 
 [Open the web app](https://lumos-pdf-elmul.pages.dev/)
 
