@@ -44,6 +44,6 @@ See the privacy policies of [Cloudflare](https://www.cloudflare.com/privacypolic
 
 ## Questions, requests and changes
 
-For access, correction, deletion or other privacy questions, contact Elmul through [ELMORE GitHub Issues](https://github.com/elmulsoad/LumosReleases/issues). **Issues are public.** Ask for a private follow-up before sharing anything sensitive. Never post documents, personal details, sign-in links, tokens or passwords. GitHub may retain your public report and account name. Elmul can only act on information within Elmul’s control. Your rights and options for contacting a data protection authority depend on applicable law.
+For access, correction, deletion or other privacy questions, contact Elmul through [ELMORE GitHub Issues](https://github.com/elmulsoad/ElmorePDFReleases/issues). **Issues are public.** Ask for a private follow-up before sharing anything sensitive. Never post documents, personal details, sign-in links, tokens or passwords. GitHub may retain your public report and account name. Elmul can only act on information within Elmul’s control. Your rights and options for contacting a data protection authority depend on applicable law.
 
 Updates to this policy will appear here with a revised effective date. [Read the ELMORE software license](https://lumos-pdf-elmul.pages.dev/terms).

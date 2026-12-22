@@ -4,7 +4,7 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Download for Windows](https://github.com/elmulsoad/LumosReleases/releases/latest/download/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/LumosReleases/releases/latest/download/ELMORE.apk) · [Open ELMORE Web](https://lumos-pdf-elmul.pages.dev/)
+[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE.apk) · [Open ELMORE Web](https://lumos-pdf-elmul.pages.dev/)
 
 ## Get started
 
@@ -18,7 +18,7 @@ ELMORE works offline without an account. ELMORE is the new name for Lumos. Keep 
 
 Upgrading from Lumos? Install ELMORE over your existing app without uninstalling or clearing data. The files named Lumos-Setup.exe and Lumos.apk in release 1.23.0 are identical compatibility copies for older update checks. Download only one installer for your device.
 
-In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. When prompted, open the [latest release](https://github.com/elmulsoad/LumosReleases/releases/latest) and install the file for your device over the existing app. Back up important documents before upgrading.
+In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. When prompted, open the [latest release](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest) and install the file for your device over the existing app. Back up important documents before upgrading.
 
 The web app updates separately through Cloudflare. When an update is ready, return to the library and reload.
 
@@ -38,7 +38,7 @@ For offline access, open the web app and the documents you need while online. Cl
 
 ## Verify a download
 
-Compare your SHA-256 result with the matching entry in [SHA256SUMS.txt](https://github.com/elmulsoad/LumosReleases/releases/latest/download/SHA256SUMS.txt) from the same release.
+Compare your SHA-256 result with the matching entry in [SHA256SUMS.txt](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/SHA256SUMS.txt) from the same release.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\ELMORE-Setup.exe
@@ -55,6 +55,6 @@ ELMORE is free to use for personal, educational and internal workplace purposes.
 
 ## Report a problem
 
-[Open an issue](https://github.com/elmulsoad/LumosReleases/issues) with the app version, device, and steps to reproduce the issue. Keep personal documents, credentials, and account details out of public reports.
+[Open an issue](https://github.com/elmulsoad/ElmorePDFReleases/issues) with the app version, device, and steps to reproduce the issue. Keep personal documents, credentials, and account details out of public reports.
 
 Created by Elmul.

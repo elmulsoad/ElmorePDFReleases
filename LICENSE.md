@@ -8,7 +8,7 @@ This license covers the original parts of ELMORE PDF Reader for Windows, Android
 
 Elmul grants you a free, non-exclusive, worldwide, non-transferable license to install and use ELMORE on devices you own or manage. Personal, educational, nonprofit and commercial workplace use are permitted. Organizations may install official, unmodified copies on managed devices for internal use. You may keep reasonable backup copies.
 
-You may share links to the [official downloads](https://github.com/elmulsoad/LumosReleases/releases/latest) and [web app](https://lumos-pdf-elmul.pages.dev/). If you do not accept this license, do not use the software.
+You may share links to the [official downloads](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest) and [web app](https://lumos-pdf-elmul.pages.dev/). If you do not accept this license, do not use the software.
 
 ## Ownership and restrictions
 
@@ -38,4 +38,4 @@ To the extent permitted by law, ELMORE is provided “as is” without warrantie
 
 You may end this license by stopping use and removing your copies of ELMORE. Elmul may terminate your permission for a material breach that remains uncorrected 30 days after notice. If permission ends, stop using ELMORE and remove your software copies. Your rights to your own documents continue.
 
-For permissions or license questions, contact Elmul through [ELMORE GitHub Issues](https://github.com/elmulsoad/LumosReleases/issues). Keep confidential information out of public posts.
+For permissions or license questions, contact Elmul through [ELMORE GitHub Issues](https://github.com/elmulsoad/ElmorePDFReleases/issues). Keep confidential information out of public posts.
