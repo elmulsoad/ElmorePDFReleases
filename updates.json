@@ -1,0 +1,12 @@
+{
+  "windows": {
+    "version": "1.23.6",
+    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/v1.23.6/ELMORE-Setup.exe",
+    "sha256": "b2cda9b3d31cf20da05a9c504a210a4af235e573341c579aee24893ed0b50142"
+  },
+  "android": {
+    "version": "1.23.6",
+    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/v1.23.6/ELMORE.apk",
+    "sha256": "13efdd5cf045124c0b1940feec817b72bf9ac166c5e276fe3c9d87f1ce00e292"
+  }
+}

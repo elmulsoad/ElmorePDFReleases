@@ -1,12 +1,8 @@
-# ELMORE PDF Reader 1.23.5
+# ELMORE PDF Reader 1.23.6
 
-On Android, Back exits ELMORE only from the start page.
+Windows and Android now check for updates independently. Install 1.23.6 on each device to switch to the new update system. Future updates will prompt you only when a newer version is available for your platform.
 
-- Back closes open menus and dialogs first.
-- From a PDF or note, Back returns to the library.
-- From a collection, Favorites, search results or the expanded All PDFs list, Back restores the start page.
-
-Windows retains the features of 1.23.4 and shares this release number for update compatibility.
+Your existing automatic check preference and reminder schedule are preserved. Use **Settings → Updates → Check for updates** to check manually. **Get update** opens the download for your device.
 
 [Open the web app](https://lumos-pdf-elmul.pages.dev/)
 
