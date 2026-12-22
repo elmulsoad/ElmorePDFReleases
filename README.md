@@ -16,7 +16,7 @@ ELMORE works offline without an account. ELMORE is the new name for Lumos. Keep 
 
 ## Updates
 
-Upgrading from Lumos? Install ELMORE over your existing app without uninstalling or clearing data. The files named Lumos-Setup.exe and Lumos.apk in release 1.23.0 are identical compatibility copies for older update checks. Download only one installer for your device.
+Upgrading from Lumos? Install ELMORE over your existing app without uninstalling or clearing data. The files named Lumos-Setup.exe and Lumos.apk in the latest release are identical compatibility copies for older update checks. Download only one installer for your device.
 
 In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. When prompted, open the [latest release](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest) and install the file for your device over the existing app. Back up important documents before upgrading.
 
