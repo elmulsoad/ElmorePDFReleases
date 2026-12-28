@@ -14,7 +14,7 @@ The web app uses browser storage for the reader, library, settings and sessions.
 
 If you sign in, Google or Microsoft handles authentication. ELMORE can receive account identifiers, a name, email address, profile image, permission grants and session tokens. It uses these to display the account, keep libraries separate, check access and reconnect. Depending on the platform, sign-in information can persist on your device. Enter your provider password only on the provider’s own sign-in screen.
 
-Google Drive uses the drive.file permission to work with files ELMORE creates or that you make available to it. ELMORE uses an ELMORE folder in Drive and continues using the original Lumos folder for existing libraries. OneDrive uses the Files.ReadWrite.AppFolder permission for its app folder. ELMORE may request available storage and file sizes to show space usage and report sync problems.
+Google Drive uses the drive.file permission to work with files ELMORE creates or that you make available to it. ELMORE uses an ELMORE folder in Drive and continues using the original sync folder for existing libraries. OneDrive uses the Files.ReadWrite.AppFolder permission for its app folder. ELMORE may request available storage and file sizes to show space usage and report sync problems.
 
 When sync is enabled, ELMORE sends PDFs, notes and library records directly to your connected provider and downloads them on linked devices. Records can include document identifiers, titles, annotations, reading progress, edits, tags, collection membership, timestamps, a random device identifier and deletion markers. These help reconcile changes across devices. Cloudflare serves the web app. It does not host your synced library.
 
@@ -46,4 +46,4 @@ See the privacy policies of [Cloudflare](https://www.cloudflare.com/privacypolic
 
 For access, correction, deletion or other privacy questions, contact Elmul through [ELMORE GitHub Issues](https://github.com/elmulsoad/ElmorePDFReleases/issues). **Issues are public.** Ask for a private follow-up before sharing anything sensitive. Never post documents, personal details, sign-in links, tokens or passwords. GitHub may retain your public report and account name. Elmul can only act on information within Elmul’s control. Your rights and options for contacting a data protection authority depend on applicable law.
 
-Updates to this policy will appear here with a revised effective date. [Read the ELMORE software license](https://lumos-pdf-elmul.pages.dev/terms).
+Updates to this policy will appear here with a revised effective date. [Read the ELMORE software license](https://elmore-pdf-elmul.pages.dev/terms).

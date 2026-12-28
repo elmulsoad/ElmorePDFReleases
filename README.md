@@ -4,13 +4,13 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE.apk) · [Open ELMORE Web](https://lumos-pdf-elmul.pages.dev/)
+[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
 
 ## Get started
 
 - **Windows x64** — Run ELMORE-Setup.exe. The current installer is unsigned, so Windows may show an unknown publisher warning.
 - **Android 9 or later** — Open ELMORE.apk. Android may ask for permission to install apps from the browser you used. The APK is signed with the ELMORE release key.
-- **iPad and web** — Open [ELMORE](https://lumos-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, use Safari’s Share → Add to Home Screen.
+- **iPad and web** — Open [ELMORE](https://elmore-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, use Safari’s Share → Add to Home Screen.
 
 ELMORE works offline without an account. Keep the same browser profile and Cloudflare site to retain local web files. 
 
@@ -49,7 +49,7 @@ A matching checksum checks file integrity. It does not verify the publisher's id
 
 ELMORE is free to use for personal, educational and internal workplace purposes. The software is proprietary. Share links to the official downloads. Your documents and annotations remain yours.
 
-[Privacy Policy](PRIVACY.md) · [Proprietary Software License](LICENSE.md) · [About ELMORE](https://lumos-pdf-elmul.pages.dev/about)
+[Privacy Policy](PRIVACY.md) · [Proprietary Software License](LICENSE.md) · [About ELMORE](https://elmore-pdf-elmul.pages.dev/about)
 
 ## Report a problem
 
