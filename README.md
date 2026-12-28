@@ -4,7 +4,7 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
+[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.21/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.20/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
 
 ## Get started
 
@@ -12,11 +12,11 @@ Read PDFs offline, mark up your work, and keep collections in sync across Window
 - **Android 9 or later** — Open ELMORE.apk. Android may ask for permission to install apps from the browser you used. The APK is signed with the ELMORE release key.
 - **iPad and web** — Open [ELMORE](https://elmore-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, use Safari’s Share → Add to Home Screen.
 
-ELMORE works offline without an account. Keep the same browser profile and Cloudflare site to retain local web files. 
+ELMORE works offline without an account. If you used the [previous site](https://elmore-pdf-elmul.pages.dev/previous), open it in the same browser profile to access your existing library. Local files and annotations stay with that site. Sync or export your documents before switching, and keep the old site data until you have verified your files.
 
 ## Updates
 
-In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. When prompted, open the [latest release](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest) and install the file for your device over the existing app. Back up important documents before upgrading.
+In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. Choose **Get update** or use the Windows and Android download buttons above to install the current version over your existing app. Back up important documents before upgrading.
 
 The web app updates separately through Cloudflare. When an update is ready, return to the library and reload.
 
@@ -36,7 +36,7 @@ For offline access, open the web app and the documents you need while online. Cl
 
 ## Verify a download
 
-Compare your SHA-256 result with the matching entry in [SHA256SUMS.txt](https://github.com/elmulsoad/ElmorePDFReleases/releases/latest/download/SHA256SUMS.txt) from the same release.
+Compare your SHA-256 result with the matching entry in [SHA256SUMS.txt](SHA256SUMS.txt) for your platform.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\ELMORE-Setup.exe
