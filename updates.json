@@ -5,8 +5,8 @@
     "sha256": "7771be92731e3f5455066b942721f11fb8a9ba1601dc3ddbb585f57b47b393d0"
   },
   "android": {
-    "version": "1.23.16",
-    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.16/ELMORE.apk",
-    "sha256": "a3b0b045ee5369a074f363383c6735e13c941e97d918061700201ced6468c8f4"
+    "version": "1.23.20",
+    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.20/ELMORE.apk",
+    "sha256": "54bc3c2bb6dd48c839363434513fe7287ce59bcac15c81a220e71ccff7b4fb54"
   }
 }
