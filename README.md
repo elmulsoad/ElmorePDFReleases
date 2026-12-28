@@ -6,6 +6,8 @@ Read PDFs offline, mark up your work, and keep collections in sync across Window
 
 [Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.21/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.22/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
 
+[ELMORE PDF Reader website](https://elmore-download.pages.dev/) · [Installation and user guide](https://elmore-download.pages.dev/docs)
+
 ## Get started
 
 - **Windows x64** — Run ELMORE-Setup.exe. The current installer is unsigned, so Windows may show an unknown publisher warning.
