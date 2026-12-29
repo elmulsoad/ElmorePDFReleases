@@ -4,21 +4,23 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Download for Windows](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.21/ELMORE-Setup.exe) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.22/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
+[Get ELMORE for Windows from the Microsoft Store](https://apps.microsoft.com/detail/9nr17fpcsqdm) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.22/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
+
+Alternative Windows download · [Standalone installer (unsigned EXE)](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.21/ELMORE-Setup.exe)
 
 [ELMORE PDF Reader website](https://elmore-download.pages.dev/) · [Installation and user guide](https://elmore-download.pages.dev/docs)
 
 ## Get started
 
-- **Windows x64** — Run ELMORE-Setup.exe. The current installer is unsigned, so Windows may show an unknown publisher warning.
+- **Windows x64** — Install ELMORE from the Microsoft Store. Alternatively, run ELMORE-Setup.exe. The standalone installer is unsigned, so Windows may show an unknown publisher warning.
 - **Android 9 or later** — Open ELMORE.apk. Android may ask for permission to install apps from the browser you used. The APK is signed with the ELMORE release key.
-- **iPad and web** — Open [ELMORE](https://elmore-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, use Safari’s Share → Add to Home Screen.
+- **iPad and web** — Open [ELMORE](https://elmore-pdf-elmul.pages.dev/) online once and wait for “Ready offline”. On iPad, tap Share → Add to Home Screen in Safari. Choose View More if needed. Enable Open as Web App if shown, then tap Add.
 
 ELMORE works offline without an account. If you used the [previous site](https://elmore-pdf-elmul.pages.dev/previous), open it in the same browser profile to access your existing library. Local files and annotations stay with that site. Sync or export your documents before switching, and keep the old site data until you have verified your files.
 
 ## Updates
 
-In Windows and Android, open **Settings → Updates → Check for updates**, or enable **Check automatically**. Choose **Get update** or use the Windows and Android download buttons above to install the current version over your existing app. Back up important documents before upgrading.
+The Microsoft Store manages updates for the Store edition. For standalone Windows and Android installations, open **Settings → Updates → Check for updates**, or enable **Check automatically**. Choose **Get update** or use the standalone Windows and Android links above to install the current version over your existing app. Back up important documents before upgrading.
 
 The web app updates separately through Cloudflare. When an update is ready, return to the library and reload.
 
