@@ -4,7 +4,7 @@
 
 Read PDFs offline, mark up your work, and keep collections in sync across Windows, Android, and the web.
 
-[Get ELMORE for Windows from the Microsoft Store](https://apps.microsoft.com/detail/9nr17fpcsqdm) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.45/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
+[Get ELMORE for Windows from the Microsoft Store](https://apps.microsoft.com/detail/9nr17fpcsqdm) · [Download for Android](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.46/ELMORE.apk) · [Open ELMORE Web](https://elmore-pdf-elmul.pages.dev/)
 
 Alternative Windows download · [Standalone installer (unsigned EXE)](https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.46/ELMORE-Setup.exe)
 
