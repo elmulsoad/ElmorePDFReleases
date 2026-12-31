@@ -1,12 +1,12 @@
 {
-    "windows":  {
-                    "version":  "1.23.41",
-                    "url":  "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.41/ELMORE-Setup.exe",
-                    "sha256":  "15e5161fb3e5c0c366986e178792e75c2e1dd11610080003981ab67797bc52cc"
-                },
-    "android":  {
-                    "version":  "1.23.41",
-                    "url":  "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.41/ELMORE.apk",
-                    "sha256":  "dc5ed7f4256d227313b7fc494a4cdb691a9e091fb738c092ccf1c5ca01d9de28"
-                }
+  "windows": {
+    "version": "1.23.41",
+    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/windows-v1.23.41/ELMORE-Setup.exe",
+    "sha256": "15e5161fb3e5c0c366986e178792e75c2e1dd11610080003981ab67797bc52cc"
+  },
+  "android": {
+    "version": "1.23.42",
+    "url": "https://github.com/elmulsoad/ElmorePDFReleases/releases/download/android-v1.23.42/ELMORE.apk",
+    "sha256": "6216209e869d44f617c6ae3b7023d42bb16f87d4d395a20e33057552b060f44b"
+  }
 }
